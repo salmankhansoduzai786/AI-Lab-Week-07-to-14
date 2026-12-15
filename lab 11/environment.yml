@@ -1,0 +1,11 @@
+name: ai-lab11
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas=2.2.3
+  - scikit-learn=1.8.0
+  - matplotlib
+  - joblib=1.5.3
+  - ipykernel
+  - notebook
