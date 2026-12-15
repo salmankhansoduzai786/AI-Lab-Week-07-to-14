@@ -1,0 +1,2 @@
+Raw shape: (150, 5); processed shape: (149, 5). Missing values: 0; exact duplicates: 1.
+Removed exact duplicates for this exercise; identical flowers may be distinct in practice. Numeric columns converted to numeric; median imputation only if missing. Missing target labels would be dropped. Species encoded setosa=0, versicolor=1, virginica=2. Raw file unchanged. No model trained.
